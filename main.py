@@ -1,4 +1,4 @@
-GPS_LINE = "Recalculating... If anyone asks, you live here now. Enjoy your new career as a forest hermit!"
+GPS_LINE = "Recalculating... Excellent choice on that completely wrong turn! Please enjoy this cheerful descent into a cornfield."
 
 def main():
     print(GPS_LINE)
